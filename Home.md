@@ -5,7 +5,7 @@ This is of use for defining validation plans, or sampling strategy, by cancellin
 
 The plugin takes in input:
 - A shapefile of points;
-- A raster file.
+- A raster file;
 - The size of the output square polygons to draw around the points, as a number of pixels of the input image.
 
 Each point of the input vector file is located on a pixel of the input raster; this pixel will be the center of the squares to draw, each square having to match the border of the pixels. As the pixel selected by the input points is the center of the square to draw, the size of the square (its width) must be an odd number of pixels.
